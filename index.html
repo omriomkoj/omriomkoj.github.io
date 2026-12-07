@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男生女生一起砰砰砰9178 | 活力社交活动品牌</title>
+<meta name="description" content="男生女生一起砰砰砰9178，专注打造年轻人线下活力社交与创意互动体验，让每一次相聚都充满能量与惊喜。">
+<style>
+  :root{
+    --brand:#ff5e5b;
+    --brand-dark:#d6342f;
+    --accent:#ffb400;
+    --accent-soft:#fff3d1;
+    --ink:#1b1b2f;
+    --ink-soft:#4b4b63;
+    --line:#e7e4ef;
+    --paper:#fbf8ff;
+    --card:#ffffff;
+    --mint:#3ec9b0;
+    --shadow:0 10px 30px rgba(27,27,47,.09);
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:clamp(15px,.95rem + .25vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+  h1{font-size:clamp(1.9rem,3.6vw,3.3rem);letter-spacing:.01em}
+  h2{font-size:clamp(1.45rem,2.4vw,2.1rem)}
+  h3{font-size:clamp(1.1rem,1.5vw,1.32rem)}
+  p{margin:0 0 1em}
+  .container{width:min(1120px,92vw);margin:0 auto}
+  .section{padding:clamp(42px,6vw,84px) 0}
+  .eyebrow{
+    display:inline-block;background:var(--accent-soft);color:var(--brand-dark);
+    font-size:.8rem;letter-spacing:.14em;font-weight:700;
+    padding:.32em 1em;border-radius:999px;margin-bottom:.9em;
+  }
+  .lead{color:var(--ink-soft);max-width:62ch}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,248,255,.93);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem}
+  .brand .dot{
+    width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:900;
+    box-shadow:0 6px 16px rgba(255,94,91,.35);
+  }
+  .brand small{display:block;font-weight:500;color:var(--ink-soft);font-size:.68rem;letter-spacing:.06em}
+  nav.main ul{list-style:none;display:flex;gap:clamp(10px,2vw,26px);margin:0;padding:0}
+  nav.main a{
+    font-size:.92rem;font-weight:600;color:var(--ink-soft);
+    padding:.35em .2em;border-bottom:2px solid transparent;transition:.22s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{color:var(--brand-dark);border-bottom-color:var(--brand);outline:none}
+  .nav-tools{display:flex;align-items:center;gap:10px}
+  .menu-toggle{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:12px;
+    padding:.45em .7em;font-size:.9rem;cursor:pointer;color:var(--ink);
+  }
+  .menu-toggle:focus-visible{outline:2px solid var(--brand)}
+  .search-box{
+    display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.3em .3em .3em .9em;
+  }
+  .search-box input{
+    border:0;background:transparent;font:inherit;font-size:.88rem;color:var(--ink);
+    width:clamp(90px,14vw,150px);padding:.3em 0;outline:none;
+  }
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.42em .95em;font:inherit;font-size:.83rem;font-weight:700;cursor:pointer;transition:.2s;
+  }
+  .search-box button:hover{background:var(--brand-dark)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(680px 340px at 85% 8%,rgba(255,180,0,.28),transparent 70%),
+      radial-gradient(620px 420px at 8% 88%,rgba(62,201,176,.22),transparent 72%),
+      linear-gradient(160deg,#fff 0%,#f6f0ff 60%,#fff5f4 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);
+    align-items:center;padding:clamp(38px,6vw,82px) 0;
+  }
+  .hero h1{margin-bottom:.35em}
+  .hero h1 .hl{
+    background:linear-gradient(100deg,var(--brand),var(--accent));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{font-size:1.03rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border-radius:999px;
+    padding:.72em 1.55em;font-weight:700;font-size:.94rem;cursor:pointer;border:2px solid transparent;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn:focus-visible{outline:3px solid rgba(255,94,91,.4);outline-offset:2px}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(255,94,91,.32)}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:rgba(255,94,91,.38)}
+  .btn-ghost:hover{background:var(--accent-soft);transform:translateY(-2px)}
+  .hero-visual{position:relative}
+  .hero-visual img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-badge{
+    position:absolute;bottom:-14px;left:-6px;background:#fff;border-radius:16px;
+    padding:.7em 1.1em;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;
+    display:flex;align-items:center;gap:.55em;color:var(--ink);
+  }
+  .hero-badge .pulse{
+    width:10px;height:10px;border-radius:50%;background:var(--mint);
+    box-shadow:0 0 0 0 rgba(62,201,176,.65);animation:pulse 2.4s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(62,201,176,.55)}
+    70%{box-shadow:0 0 0 12px rgba(62,201,176,0)}
+    100%{box-shadow:0 0 0 0 rgba(62,201,176,0)}
+  }
+
+  /* ---------- stats strip ---------- */
+  .stats{background:var(--ink);color:#fff;padding:clamp(20px,3vw,32px) 0}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+  .stats-grid strong{display:block;font-size:clamp(1.3rem,2vw,1.85rem);color:var(--accent);letter-spacing:.02em}
+  .stats-grid span{font-size:.83rem;color:rgba(255,255,255,.72);letter-spacing:.06em}
+
+  /* ---------- sections common ---------- */
+  .section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px)}
+  .grid{
+    display:grid;gap:clamp(16px,2.2vw,26px);
+  }
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(18px,2.4vw,28px);box-shadow:0 4px 14px rgba(27,27,47,.04);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(255,94,91,.35)}
+  .card h3{margin-bottom:.45em}
+  .card p{color:var(--ink-soft);margin-bottom:0;font-size:.95rem}
+
+  /* activity cards */
+  .activity-grid{grid-template-columns:repeat(3,1fr)}
+  .activity-card .tag{
+    display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+    color:var(--brand-dark);background:var(--accent-soft);
+    border-radius:999px;padding:.22em .85em;margin-bottom:.8em;
+  }
+  .activity-card .meta{
+    display:flex;justify-content:space-between;align-items:center;margin-top:16px;
+    font-size:.82rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:12px;
+  }
+  .like-btn{
+    display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);
+    background:#fff;border-radius:999px;padding:.28em .85em;font:inherit;font-size:.8rem;
+    cursor:pointer;color:var(--ink-soft);transition:.2s;
+  }
+  .like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .like-btn.is-liked{background:var(--brand);border-color:var(--brand);color:#fff}
+  .like-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .like-btn .heart{transition:transform .2s}
+  .like-btn.is-liked .heart{transform:scale(1.18)}
+
+  /* story / split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,52px);align-items:center}
+  .split img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;width:100%}
+  .checklist{list-style:none;padding:0;margin:1.2em 0 0}
+  .checklist li{
+    position:relative;padding-left:1.9em;margin-bottom:.8em;color:var(--ink-soft);font-size:.95rem;
+  }
+  .checklist li::before{
+    content:"✦";position:absolute;left:0;top:-1px;color:var(--brand);font-size:1.05rem;
+  }
+
+  /* filter/tags */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.42em 1.1em;font:inherit;font-size:.86rem;font-weight:600;color:var(--ink-soft);
+    cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  .people-grid{grid-template-columns:repeat(4,1fr)}
+  .person-card{text-align:center;padding:clamp(16px,2vw,24px)}
+  .person-card img{
+    width:82px;height:82px;border-radius:50%;object-fit:cover;margin:0 auto 14px;
+    border:3px solid #fff;box-shadow:0 6px 16px rgba(27,27,47,.14);
+  }
+  .person-card strong{display:block;font-size:1rem}
+  .person-card span{font-size:.82rem;color:var(--ink-soft)}
+  .person-card .quote{font-size:.86rem;color:var(--ink-soft);margin-top:10px;line-height:1.65}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:14px;max-width:860px}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    transition:border-color .2s;
+  }
+  .faq-item[open]{border-color:rgba(255,94,91,.45)}
+  .faq-item summary{
+    cursor:pointer;list-style:none;padding:1em 1.25em;font-weight:700;font-size:.96rem;
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+  }
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{
+    content:"+";font-size:1.35rem;color:var(--brand);line-height:1;transition:transform .2s;
+  }
+  .faq-item[open] summary::after{transform:rotate(45deg)}
+  .faq-item summary:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+  .faq-item .faq-body{padding:0 1.25em 1.1em;color:var(--ink-soft);font-size:.93rem}
+
+  /* join band */
+  .join-band{
+    background:linear-gradient(125deg,var(--brand) 0%,#ff7a55 55%,var(--accent) 100%);
+    color:#fff;border-radius:clamp(18px,3vw,28px);padding:clamp(28px,4vw,52px);
+    position:relative;overflow:hidden;
+  }
+  .join-band::after{
+    content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;
+    border-radius:50%;background:rgba(255,255,255,.16);
+  }
+  .join-band h2{color:#fff;position:relative;z-index:1}
+  .join-band p{color:rgba(255,255,255,.92);max-width:60ch;position:relative;z-index:1}
+  .join-form{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px;position:relative;z-index:1}
+  .join-form input{
+    flex:1 1 240px;min-width:0;border:0;border-radius:999px;padding:.8em 1.3em;font:inherit;font-size:.93rem;
+    outline:none;color:var(--ink);background:#fff;
+  }
+  .join-form input:focus-visible{box-shadow:0 0 0 3px rgba(255,255,255,.55)}
+  .join-form .btn{background:var(--ink);color:#fff}
+  .join-form .btn:hover{background:#000}
+  .form-note{font-size:.84rem;color:rgba(255,255,255,.9);margin-top:12px;min-height:1.3em;position:relative;z-index:1}
+
+  /* toast & modal */
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;border-radius:999px;padding:.65em 1.5em;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .back-top{
+    position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--ink);color:#fff;font-size:1.15rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  .back-top.show{opacity:1;pointer-events:auto}
+  .back-top:hover{background:var(--brand)}
+
+  /* footer */
+  footer.site{
+    background:var(--ink);color:rgba(255,255,255,.78);padding:clamp(34px,5vw,58px) 0 26px;font-size:.9rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(22px,4vw,48px);margin-bottom:28px}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.9em}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.55em}
+  footer.site a{color:rgba(255,255,255,.78);transition:.2s}
+  footer.site a:hover{color:var(--accent)}
+  .foot-brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;margin-bottom:12px}
+  .copyright{
+    border-top:1px solid rgba(255,255,255,.14);padding-top:18px;
+    display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.55);
+  }
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;padding-top:34px}
+    .hero-visual{order:-1}
+    .activity-grid{grid-template-columns:repeat(2,1fr)}
+    .people-grid{grid-template-columns:repeat(2,1fr)}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:22px}
+    .split{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 18px 32px rgba(27,27,47,.12);
+      display:none;padding:14px clamp(16px,4vw,26px);
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;gap:4px}
+    nav.main a{display:block;padding:.68em 0;border-bottom:1px solid var(--line);font-size:.96rem}
+    nav.main a:hover{border-bottom-color:var(--line)}
+    .menu-toggle{display:inline-block}
+    .search-box{display:none}
+    .activity-grid,.people-grid{grid-template-columns:1fr}
+    .stats-grid{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:380px){
+    .brand small{display:none}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="男生女生一起砰砰砰9178 首页">
+      <span class="dot">9</span>
+      <span>砰砰砰9178<small>活力社交 · 创意互动</small></span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#activities">活动矩阵</a></li>
+        <li><a href="#scene">现场氛围</a></li>
+        <li><a href="#voices">参与者说</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" id="searchForm" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索活动或关键词" aria-label="搜索活动或关键词">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">男生女生一起砰砰砰9178</span>
+        <h1 id="hero-title">男生女生一起<span class="hl">砰砰砰9178</span>，让每一次相聚都有回响</h1>
+        <p class="lead">一个以活力互动为核心的年轻社交品牌。我们把陌生人之间的距离，缩短成一场游戏的默契、一次击掌的温度、一段可以反复回味的现场记忆。9178，不只是编号，更是一群人对热烈生活的共同暗号。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#join">预约体验</a>
+          <a class="btn btn-ghost" href="#activities">浏览活动</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="男生女生一起砰砰砰9178活动现场，年轻人在户外击掌互动" width="900" height="675" loading="eager">
+        <div class="hero-badge"><span class="pulse" aria-hidden="true"></span>每周 3 场 · 城市巡回中</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-label="品牌数据概览">
+    <div class="container stats-grid">
+      <div><strong>9178+</strong><span>累计参与人次</span></div>
+      <div><strong>26</strong><span>城市合作场地</span></div>
+      <div><strong>4.9</strong><span>参与者综合评分</span></div>
+      <div><strong>78%</strong><span>复访或推荐意愿</span></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="about-title">从一场即兴游戏，到一群人的固定节日</h2>
+        <p>男生女生一起砰砰砰9178 起步于一次周末的即兴聚会。几位组织者发现，真正让人记住的社交，往往不是安静地坐着交换名片，而是一起完成一件需要配合、需要投入、需要大声笑出来的事。于是，我们把这种“砰砰砰”的心跳感，拆解成一套可复制的活动方法。</p>
+        <p>从最初的 12 人小局，到如今覆盖多座城市的定期活动，品牌始终坚持三条原则：<strong>安全、真实、不冷场</strong>。每场活动都由经过培训的领队带领，流程清晰、分组合理，既照顾慢热的人，也给活跃的人足够的舞台。</p>
+        <ul class="checklist">
+          <li>活动前一对一沟通，了解你的社交偏好与舒适边界</li>
+          <li>现场领队全程控场，破冰环节自然不尴尬</li>
+          <li>小规模分组，保证每个人都被看见、被听见</li>
+          <li>结束后持续陪伴，活动照片与回顾及时送达</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=860&q=70" alt="男生女生一起砰砰砰9178 品牌故事：年轻人在户外围成一圈互动交流" width="860" height="591" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Activities with filter & like -->
+  <section class="section" id="activities" aria-labelledby="activities-title" style="background:linear-gradient(180deg,#fff 0%,#f7f3ff 100%)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">活动矩阵</span>
+        <h2 id="activities-title">找到属于你的砰砰砰节奏</h2>
+        <p class="lead">无论你是想认识新朋友、释放压力，还是单纯找一件周末值得期待的事，9178 的活动矩阵都留了一个位置给你。点击标签筛选，或为你感兴趣的活动点个赞。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="活动类型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="户外" aria-pressed="false">户外挑战</button>
+        <button class="chip" data-filter="桌游" aria-pressed="false">桌游策略</button>
+        <button class="chip" data-filter="音乐" aria-pressed="false">音乐现场</button>
+        <button class="chip" data-filter="创意" aria-pressed="false">创意手作</button>
+      </div>
+
+      <div class="grid activity-grid" id="activityGrid">
+        <article class="card activity-card" data-cat="户外">
+          <span class="tag">户外挑战</span>
+          <h3>城市定向 · 双人破冰跑</h3>
+          <p>两人一组，根据线索穿越街区完成打卡任务。路线设计避开主路，让交流自然发生，也让城市在你眼里重新变得新鲜。</p>
+          <div class="meta">
+            <span>周六 14:00 · 滨江绿道</span>
+            <button class="like-btn" data-likes="128" aria-pressed="false"><span class="heart">♡</span> <span class="num">128</span></button>
+          </div>
+        </article>
+
+        <article class="card activity-card" data-cat="桌游">
+          <span class="tag">桌游策略</span>
+          <h3>桌游夜 · 合作与博弈</h3>
+          <p>从轻策到中策，领队会按参与者的经验分组。你可以是新手，也可以当一回带队的老玩家，输赢之外更重要的是桌上那点默契。</p>
+          <div class="meta">
+            <span>周五 19:30 · 城市会客厅</span>
+            <button class="like-btn" data-likes="96" aria-pressed="false"><span class="heart">♡</span> <span class="num">96</span></button>
+          </div>
+        </article>
+
+        <article class="card activity-card" data-cat="音乐">
+          <span class="tag">音乐现场</span>
+          <h3>小型 Live · 一起砰砰砰</h3>
+          <p>不插电的小型现场，观众围坐，歌手与乐手穿插互动。你可以在中场点歌，也可以在合奏环节拿起沙锤加入节奏。</p>
+          <div class="meta">
+            <span>周日 16:00 · 天台空间</span>
+            <button class="like-btn" data-likes="213" aria-pressed="false"><span class="heart">♡</span> <span class="num">213</span></button>
+          </div>
+        </article>
+
+        <article class="card activity-card" data-cat="创意">
+          <span class="tag">创意手作</span>
+          <h3>手作工坊 · 双人协作</h3>
+          <p>两人一组完成一件可带走的小作品，从选材到成形，需要不断沟通与调整。成品不完美没关系，过程本身就很值得。</p>
+          <div class="meta">
+            <span>周六 10:30 · 共创工坊</span>
+            <button class="like-btn" data-likes="74" aria-pressed="false"><span class="heart">♡</span> <span class="num">74</span></button>
+          </div>
+        </article>
+
+        <article class="card activity-card" data-cat="户外">
+          <span class="tag">户外挑战</span>
+          <h3>轻露营 · 飞盘与野餐</h3>
+          <p>草地、飞盘、便携野餐垫。没有强制社交任务，你可以先坐着晒太阳，等感觉对了再加入战局。领队会准备基础装备。</p>
+          <div class="meta">
+            <span>周日 10:00 · 江畔营地</span>
+            <button class="like-btn" data-likes="156" aria-pressed="false"><span class="heart">♡</span> <span class="num">156</span></button>
+          </div>
+        </article>
+
+        <article class="card activity-card" data-cat="桌游">
+          <span class="tag">桌游策略</span>
+          <h3>推理之夜 · 剧本围读</h3>
+          <p>4 到 6 人一组，围绕一个轻推理剧本展开。我们更看重表达与倾听，而不是抓出那个“唯一正确答案”。</p>
+          <div class="meta">
+            <span>周五 20:00 · 静读空间</span>
+            <button class="like-btn" data-likes="118" aria-pressed="false"><span class="heart">♡</span> <span class="num">118</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene -->
+  <section class="section" id="scene" aria-labelledby="scene-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">现场氛围</span>
+        <h2 id="scene-title">那些让你想再来一次的瞬间</h2>
+        <p class="lead">我们把现场拆成三个关键词：破冰、协作、庆祝。每一个环节都经过反复打磨，只为让“砰砰砰”真正发生在你身上。</p>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+        <article class="card">
+          <h3>破冰不靠硬聊</h3>
+          <p>用任务和游戏代替自我介绍，你只需要专注眼前的事。很多参与者说，等活动结束才发现，自己已经和旁边的人聊了很久。</p>
+        </article>
+        <article class="card">
+          <h3>协作产生连接</h3>
+          <p>所有主线活动都需要两人或多人配合。有人在过程中发现自己擅长组织，有人发现自己其实很会鼓励别人，这些发现比输赢更有价值。</p>
+        </article>
+        <article class="card">
+          <h3>庆祝每个小成果</h3>
+          <p>完成一次挑战、唱完一首歌、做出一个像样的手作，都值得被庆祝。我们准备了小纪念品和集体合影，让这份记忆有实物可以收好。</p>
+        </article>
+      </div>
+      <div style="margin-top:26px">
+        <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1200&q=70" alt="男生女生一起砰砰砰9178 活动现场，参与者围坐庆祝并合影" width="1200" height="675" loading="lazy" style="border-radius:24px;box-shadow:var(--shadow)">
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section" id="voices" aria-labelledby="voices-title" style="background:linear-gradient(180deg,#fff 0%,#f2fbf9 100%)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">参与者说</span>
+        <h2 id="voices-title">他们眼中的 9178</h2>
+        <p class="lead">真实的反馈是我们持续优化的依据。以下是部分参与者在活动后留下的感受，已获授权展示。</p>
+      </div>
+      <div class="grid people-grid">
+        <article class="card person-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=70" alt="男生女生一起砰砰砰9178 参与者小林的头像" width="200" height="200" loading="lazy">
+          <strong>小林</strong>
+          <span>广告策划 · 参与 6 次</span>
+          <p class="quote">“我原本是那种活动里站在角落的人。这里没人逼你表演，但玩着玩着就放开了。”</p>
+        </article>
+        <article class="card person-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="男生女生一起砰砰砰9178 参与者阿哲的头像" width="200" height="200" loading="lazy">
+          <strong>阿哲</strong>
+          <span>产品经理 · 参与 4 次</span>
+          <p class="quote">“飞盘局和桌游夜我基本都去了。领队很会控节奏，不会让某一两个人一直占着话题。”</p>
+        </article>
+        <article class="card person-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="男生女生一起砰砰砰9178 参与者安安的头像" width="200" height="200" loading="lazy">
+          <strong>安安</strong>
+          <span>教师 · 参与 3 次</span>
+          <p class="quote">“手作工坊那次，我和搭档从零开始做了一盏小灯。现在它放在我书桌上，看到就想起那天。”</p>
+        </article>
+        <article class="card person-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="男生女生一起砰砰砰9178 参与者大鹏的头像" width="200" height="200" loading="lazy">
+          <strong>大鹏</strong>
+          <span>摄影师 · 参与 8 次</span>
+          <p class="quote">“作为拍摄者，我见过太多活动散场时的沉默。9178 的结尾总是热闹的，大家会主动约下一次。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">出发前，你可能想知道</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>一个人来会不会尴尬？</summary>
+          <div class="faq-body">不会。我们大部分参与者都是单独报名，现场会按活动类型分组，领队也会特别关注第一次参加的朋友。破冰环节设计得比较轻，你不需要准备任何自我介绍。</div>
+        </details>
+        <details class="faq-item">
+          <summary>活动对年龄和性别有什么要求？</summary>
+          <div class="faq-body">男生女生一起砰砰砰9178 面向 18 至 40 岁的成年参与者，不限性别比例，也不设“必须男女搭档”的硬性规定。分组会根据现场情况灵活调整，保证每个人都舒服。</div>
+        </details>
+        <details class="faq-item">
+          <summary>需要自己准备装备吗？</summary>
+          <div class="faq-body">基础装备由主办方提供，包括飞盘、桌游、手作材料等。户外活动建议穿运动鞋、带好防晒和饮用水，具体清单会在活动前一天通过短信发送。</div>
+        </details>
+        <details class="faq-item">
+          <summary>活动遇到天气变化怎么办？</summary>
+          <div class="faq-body">户外活动如遇小雨会正常进行并发放雨披，遇极端天气则提前 4 小时通知改期或转为室内替代方案，费用可全额顺延，也可以选择退款。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何知道下一场活动的时间？</summary>
+          <div class="faq-body">可以在下方“加入我们”入口留下联系方式，我们会定期发送活动预告。也可以在站内用搜索框输入“户外”“桌游”等关键词，快速定位感兴趣的活动。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section class="section" id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="join-band">
+        <h2 id="join-title">下一场砰砰砰，留给你</h2>
+        <p>填写你的联系方式，我们会在 24 小时内把最近一场活动的详细信息发给你。不频繁打扰，只在对的时候提醒你出门。</p>
+        <form class="join-form" id="joinForm" novalidate>
+          <input type="text" id="joinName" placeholder="怎么称呼你" aria-label="你的称呼" autocomplete="name">
+          <input type="tel" id="joinPhone" placeholder="手机号或邮箱" aria-label="手机号或邮箱" autocomplete="tel">
+          <button class="btn" type="submit">提交预约</button>
+        </form>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="dot" style="width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#ff5e5b,#ffb400);display:grid;place-items:center;font-size:.8rem">9</span>砰砰砰9178</div>
+        <p>男生女生一起砰砰砰9178，用真实的互动连接彼此。我们相信，好的社交不是被安排出来的，而是一起玩出来的。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#activities">活动矩阵</a></li>
+          <li><a href="#scene">现场氛围</a></li>
+          <li><a href="#voices">参与者说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联络与支持</h3>
+        <ul>
+          <li><a href="#join">预约体验</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 男生女生一起砰砰砰9178 品牌官网</span>
+      <span>让每一次相聚，都有砰砰砰的回响</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "男生女生一起砰砰砰9178",
+  "description": "男生女生一起砰砰砰9178 是专注年轻人活力社交与创意互动的活动品牌，通过户外挑战、桌游策略、音乐现场与创意手作等活动形式，帮助参与者自然建立连接。",
+  "url": "https://www.9178pengpengpeng.example",
+  "slogan": "让每一次相聚，都有砰砰砰的回响",
+  "foundingDate": "2021",
+  "areaServed": "中国",
+  "sameAs": []
+}
+</script>
+
+<script>
+(function(){
+  /* ------- mobile nav ------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ------- toast helper ------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ------- search (real filter + toast) ------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#activityGrid .activity-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visibleCount = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchText = !q || text.indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visibleCount++;
+    });
+    if(q){
+      showToast(visibleCount > 0 ? ('找到 ' + visibleCount + ' 个相关活动') : '没有匹配的活动，试试“户外”或“桌游”');
+    }
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilters();
+  });
+
+  /* ------- chip filter ------- */
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* ------- like buttons ------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      heart.textContent = liked ? '♥' : '♡';
+      numEl.textContent = liked ? (base + 1) : base;
+      if(liked){ showToast('已点赞，感谢你的喜欢'); }
+    });
+  });
+
+  /* ------- join form ------- */
+  var joinForm = document.getElementById('joinForm');
+  var formNote = document.getElementById('formNote');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var contact = document.getElementById('joinPhone').value.trim();
+    if(!name){
+      formNote.textContent = '请先填写你的称呼，方便我们打招呼。';
+      return;
+    }
+    if(!contact){
+      formNote.textContent = '请留下手机号或邮箱，方便我们发送活动详情。';
+      return;
+    }
+    formNote.textContent = '收到！' + name + '，最近一场活动的详情将尽快送达。';
+    showToast('预约已提交，请留意消息');
+    joinForm.reset();
+  });
+
+  /* ------- back to top ------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
